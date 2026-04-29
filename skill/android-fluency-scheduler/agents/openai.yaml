@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Fluency Scheduler"
+  short_description: "Android fluency-aware scheduling project helper"
+  default_prompt: "Use $android-fluency-scheduler to continue developing my Android fluency-aware scheduling graduation project."

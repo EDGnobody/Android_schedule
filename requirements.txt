@@ -1,0 +1,2 @@
+# Python dependencies for adb_bayesian_tuner.py
+scikit-optimize>=0.10.0
