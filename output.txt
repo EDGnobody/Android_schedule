@@ -1,0 +1,92 @@
+=== Android Tunable Discovery ===
+ATK-DLRK3588
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:su:s0
+scan_dirs: /sys/devices/system/cpu/cpufreq, /sys/devices/system/cpu, /sys/class/devfreq, /proc/sys/kernel, /proc/sys/vm, /dev/cpuset, /dev/stune, /dev/cpuctl
+max_depth: 4, su: False
+
+=== Recommended optimization candidates (12) ===
+w type     value          range                  path
+-----------------------------------------------------
+Y int      500000         500000..2e+06          /proc/sys/kernel/sched_migration_cost_ns
+Y int      1000000        100000..1e+06          /proc/sys/kernel/sched_rt_period_us
+Y int      950000         -1..1e+06              /proc/sys/kernel/sched_rt_runtime_us
+Y int      10             0..100                 /proc/sys/vm/dirty_background_ratio
+Y int      20             0..100                 /proc/sys/vm/dirty_ratio
+Y int      100            0..100                 /proc/sys/vm/swappiness
+Y int      1800000        408000..1.8e+06        /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
+Y int      408000         408000..1.8e+06        /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+Y int      2256000        408000..2.256e+06      /sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq
+Y int      408000         408000..2.256e+06      /sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq
+Y int      2256000        408000..2.256e+06      /sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq
+Y int      408000         408000..2.256e+06      /sys/devices/system/cpu/cpufreq/policy6/scaling_min_freq
+
+=== Writable numeric nodes (818) ===
+w type     value          range                  path
+-----------------------------------------------------
+Y int      0                                     /dev/cpuctl/background/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/background/cpu.shares
+Y int      0                                     /dev/cpuctl/background/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/background/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/background/notify_on_release
+Y int      0                                     /dev/cpuctl/camera-daemon/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/camera-daemon/cpu.shares
+Y int      0                                     /dev/cpuctl/camera-daemon/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/camera-daemon/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/camera-daemon/notify_on_release
+Y int      0                                     /dev/cpuctl/cgroup.clone_children
+Y int      1                                     /dev/cpuctl/cgroup.procs
+Y int      0                                     /dev/cpuctl/cgroup.sane_behavior
+Y int      1024                                  /dev/cpuctl/cpu.shares
+Y int      0                                     /dev/cpuctl/dex2oat/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/dex2oat/cpu.shares
+Y int      0                                     /dev/cpuctl/dex2oat/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/dex2oat/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/dex2oat/notify_on_release
+Y int      0                                     /dev/cpuctl/foreground/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/foreground/cpu.shares
+Y int      0                                     /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/system-background/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/system-background/notify_on_release
+Y int      660                                   /dev/cpuctl/system-background/tasks
+Y int      0                                     /dev/cpuctl/system/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/system/cpu.shares
+Y int      0                                     /dev/cpuctl/system/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/system/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/system/notify_on_release
+Y int      1                                     /dev/cpuctl/tasks
+Y int      0                                     /dev/cpuctl/top-app/cgroup.clone_children
+Y int      1024                                  /dev/cpuctl/top-app/cpu.shares
+Y int      0                                     /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive
+Y float    0.00                                  /dev/cpuctl/top-app/cpu.uclamp.min
+Y int      0                                     /dev/cpuctl/top-app/notify_on_release
+Y int      0                                     /dev/cpuset/background/cgroup.clone_children
+Y int      634                                   /dev/cpuset/background/cgroup.procs
+Y int      0                                     /dev/cpuset/background/cpu_exclusive
+Y int      0                                     /dev/cpuset/background/effective_mems
+Y int      0                                     /dev/cpuset/background/mem_exclusive
+Y int      0                                     /dev/cpuset/background/mem_hardwall
+Y int      0                                     /dev/cpuset/background/memory_migrate
+Y int      0                                     /dev/cpuset/background/memory_pressure
+Y int      0                                     /dev/cpuset/background/memory_spread_page
+Y int      0                                     /dev/cpuset/background/memory_spread_slab
+Y int      0                                     /dev/cpuset/background/mems
+Y int      0                                     /dev/cpuset/background/notify_on_release
+Y int      1                                     /dev/cpuset/background/sched_load_balance
+Y int      -1                                    /dev/cpuset/background/sched_relax_domain_level
+
+Y int      710                                   /dev/cpuset/background/tasks
+Y int      0                                     /dev/cpuset/camera-daemon/cgroup.clone_children
+Y int      454                                   /dev/cpuset/camera-daemon/cgroup.procs
+Y int      0                                     /dev/cpuset/camera-daemon/cpu_exclusive
+Y int      0                                     /dev/cpuset/camera-daemon/effective_mems
+Y int      0                                     /dev/cpuset/camera-daemon/mem_exclusive
+Y int      0                                     /dev/cpuset/camera-daemon/mem_hardwall
+Y int      0                                     /dev/cpuset/camera-daemon/memory_migrate
+Y int      0                                     /dev/cpuset/camera-daemon/memory_pressure
+Y int      0                                     /dev/cpuset/camera-daemon/memory_spread_page
+Y int      0                                     /dev/cpuset/camera-daemon/memory_spread_slab
+Y int      0                                     /dev/cpuset/camera-daemon/mems
+Y int      0                                     /dev/cpuset/camera-daemon/notify_on_release
+... 738 more omitted; use --limit 818 to print all.
+
+Next step: paste the Recommended optimization candidates table here.

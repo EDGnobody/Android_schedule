@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Writer"
+  short_description: "Draft rigorous thesis sections"
+  default_prompt: "Use $thesis-writer to plan and draft my graduation thesis from project sources."

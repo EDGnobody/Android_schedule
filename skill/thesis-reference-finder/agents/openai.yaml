@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Reference Finder"
+  short_description: "Strict literature search for this Android thesis"
+  default_prompt: "Use $thesis-reference-finder to find verified, closely related references for my Android fluency-aware scheduling thesis."
